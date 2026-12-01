@@ -1,0 +1,20 @@
+
+name: MCXYROScoreboard
+version: 1.0.0
+main: com.mcxyro.scoreboard.MCXYROScoreboard
+api-version: '26.3'
+author: MCXYRO
+description: MCXYRO Network Scoreboard
+
+commands:
+  mcxyro:
+    description: Reload the MCXYRO scoreboard
+    usage: /mcxyro reload
+
+permissions:
+  mcxyro.admin:
+    description: Allows reloading the scoreboard
+    default: op
+
+softdepend:
+  - PlaceholderAPI
